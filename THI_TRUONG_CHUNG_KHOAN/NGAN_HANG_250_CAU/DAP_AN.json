@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "Ngân hàng 250 câu hỏi trắc nghiệm – Thị trường chứng khoán",
-  "note": "Đáp án chuẩn Chương 1, Chương 3 và Chương 4 đã được nhập. Các chương còn lại sẽ được bổ sung sau khi hoàn tất từng chương. user_attempts và results để trống cho đến khi người học làm bài.",
+  "note": "Đáp án chuẩn Chương 1, 3, 4 và 5 đã được nhập. Chương 6 sẽ được bổ sung sau khi hoàn tất. user_attempts và results để trống cho đến khi người học làm bài.",
   "answer_key": [
     {
       "question_id": "C1-001",
@@ -1202,6 +1202,406 @@
       "difficulty": "high_application",
       "correct_answer": "C",
       "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 21–22"
+    },
+    {
+      "question_id": "C5-001",
+      "chapter": 5,
+      "topic": "Khái niệm trái phiếu",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 3"
+    },
+    {
+      "question_id": "C5-002",
+      "chapter": 5,
+      "topic": "Tổ chức phát hành",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 4"
+    },
+    {
+      "question_id": "C5-003",
+      "chapter": 5,
+      "topic": "Trái chủ",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 4"
+    },
+    {
+      "question_id": "C5-004",
+      "chapter": 5,
+      "topic": "Mệnh giá trái phiếu",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 4"
+    },
+    {
+      "question_id": "C5-005",
+      "chapter": 5,
+      "topic": "Lãi suất coupon",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 4"
+    },
+    {
+      "question_id": "C5-006",
+      "chapter": 5,
+      "topic": "Tiền lãi coupon",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 4"
+    },
+    {
+      "question_id": "C5-007",
+      "chapter": 5,
+      "topic": "Ngày đáo hạn",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 4"
+    },
+    {
+      "question_id": "C5-008",
+      "chapter": 5,
+      "topic": "Kỳ hạn trái phiếu",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 4"
+    },
+    {
+      "question_id": "C5-009",
+      "chapter": 5,
+      "topic": "Lợi suất đến khi đáo hạn",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 4, 37"
+    },
+    {
+      "question_id": "C5-010",
+      "chapter": 5,
+      "topic": "Phân loại trái phiếu Chính phủ",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 5"
+    },
+    {
+      "question_id": "C5-011",
+      "chapter": 5,
+      "topic": "Trái phiếu chuyển đổi",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 6"
+    },
+    {
+      "question_id": "C5-012",
+      "chapter": 5,
+      "topic": "Trái phiếu có quyền mua lại",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 7"
+    },
+    {
+      "question_id": "C5-013",
+      "chapter": 5,
+      "topic": "Trái phiếu có quyền bán lại",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 8"
+    },
+    {
+      "question_id": "C5-014",
+      "chapter": 5,
+      "topic": "Rủi ro tín dụng",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 9"
+    },
+    {
+      "question_id": "C5-015",
+      "chapter": 5,
+      "topic": "Trái phiếu không có thời hạn",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 11"
+    },
+    {
+      "question_id": "C5-016",
+      "chapter": 5,
+      "topic": "Rủi ro lãi suất",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 9"
+    },
+    {
+      "question_id": "C5-017",
+      "chapter": 5,
+      "topic": "Rủi ro tái đầu tư",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 9"
+    },
+    {
+      "question_id": "C5-018",
+      "chapter": 5,
+      "topic": "Rủi ro lạm phát",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 9"
+    },
+    {
+      "question_id": "C5-019",
+      "chapter": 5,
+      "topic": "Rủi ro tỷ giá",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 9"
+    },
+    {
+      "question_id": "C5-020",
+      "chapter": 5,
+      "topic": "Rủi ro thanh khoản",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 9"
+    },
+    {
+      "question_id": "C5-021",
+      "chapter": 5,
+      "topic": "Điều kiện chuyển đổi trái phiếu",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 6"
+    },
+    {
+      "question_id": "C5-022",
+      "chapter": 5,
+      "topic": "Lợi ích của quyền mua lại",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 7"
+    },
+    {
+      "question_id": "C5-023",
+      "chapter": 5,
+      "topic": "Lợi ích của quyền bán lại",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 8"
+    },
+    {
+      "question_id": "C5-024",
+      "chapter": 5,
+      "topic": "Quy trình định giá trái phiếu",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 10"
+    },
+    {
+      "question_id": "C5-025",
+      "chapter": 5,
+      "topic": "Quan hệ giá và lợi suất",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 26–29"
+    },
+    {
+      "question_id": "C5-026",
+      "chapter": 5,
+      "topic": "Giá trái phiếu so với mệnh giá",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 29"
+    },
+    {
+      "question_id": "C5-027",
+      "chapter": 5,
+      "topic": "Giá tiến về mệnh giá khi đáo hạn",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 26, 30–31"
+    },
+    {
+      "question_id": "C5-028",
+      "chapter": 5,
+      "topic": "Kỳ hạn và rủi ro lãi suất",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 26, 32–33"
+    },
+    {
+      "question_id": "C5-029",
+      "chapter": 5,
+      "topic": "Coupon và mức nhạy cảm giá",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 42, 48"
+    },
+    {
+      "question_id": "C5-030",
+      "chapter": 5,
+      "topic": "Giới hạn của lợi suất hiện hành",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 35–36"
+    },
+    {
+      "question_id": "C5-031",
+      "chapter": 5,
+      "topic": "Định giá trái phiếu vĩnh cửu",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 11–12"
+    },
+    {
+      "question_id": "C5-032",
+      "chapter": 5,
+      "topic": "Định giá trái phiếu ngang mệnh giá",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 29"
+    },
+    {
+      "question_id": "C5-033",
+      "chapter": 5,
+      "topic": "Định giá trái phiếu chiết khấu",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 13, 26–29"
+    },
+    {
+      "question_id": "C5-034",
+      "chapter": 5,
+      "topic": "Định giá trái phiếu có premium",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 13, 29"
+    },
+    {
+      "question_id": "C5-035",
+      "chapter": 5,
+      "topic": "Trái phiếu trả lãi bán niên",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 15–16"
+    },
+    {
+      "question_id": "C5-036",
+      "chapter": 5,
+      "topic": "Định giá trái phiếu zero-coupon",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 17–18"
+    },
+    {
+      "question_id": "C5-037",
+      "chapter": 5,
+      "topic": "Tính lãi tích tụ",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 24–25"
+    },
+    {
+      "question_id": "C5-038",
+      "chapter": 5,
+      "topic": "Tính giá bẩn",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 24–25"
+    },
+    {
+      "question_id": "C5-039",
+      "chapter": 5,
+      "topic": "Tính lợi suất hiện hành",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 36"
+    },
+    {
+      "question_id": "C5-040",
+      "chapter": 5,
+      "topic": "Tính YTM",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 37–39"
+    },
+    {
+      "question_id": "C5-041",
+      "chapter": 5,
+      "topic": "Xác định YTM từ ví dụ trong slide",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 38"
+    },
+    {
+      "question_id": "C5-042",
+      "chapter": 5,
+      "topic": "So sánh Macaulay duration",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 45–47"
+    },
+    {
+      "question_id": "C5-043",
+      "chapter": 5,
+      "topic": "Tính modified duration",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 50–51"
+    },
+    {
+      "question_id": "C5-044",
+      "chapter": 5,
+      "topic": "Ước lượng thay đổi giá bằng modified duration",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 52–53"
+    },
+    {
+      "question_id": "C5-045",
+      "chapter": 5,
+      "topic": "Tính tỷ suất sinh lợi trong thời gian nắm giữ",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 40"
+    },
+    {
+      "question_id": "C5-046",
+      "chapter": 5,
+      "topic": "Kết hợp modified duration và convexity",
+      "difficulty": "high_application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 50–53, 59–63"
+    },
+    {
+      "question_id": "C5-047",
+      "chapter": 5,
+      "topic": "So sánh độ nhạy của hai trái phiếu",
+      "difficulty": "high_application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 5.pdf, tr. 45–48"
+    },
+    {
+      "question_id": "C5-048",
+      "chapter": 5,
+      "topic": "Kết hợp duration và convexity khi lợi suất tăng",
+      "difficulty": "high_application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 5.pdf, tr. 52, 59–63"
+    },
+    {
+      "question_id": "C5-049",
+      "chapter": 5,
+      "topic": "Chọn trái phiếu có quyền theo diễn biến lãi suất",
+      "difficulty": "high_application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 5.pdf, tr. 7–8"
+    },
+    {
+      "question_id": "C5-050",
+      "chapter": 5,
+      "topic": "Chiến lược duration danh mục",
+      "difficulty": "high_application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 5.pdf, tr. 54"
     }
   ],
   "user_attempts": [],
