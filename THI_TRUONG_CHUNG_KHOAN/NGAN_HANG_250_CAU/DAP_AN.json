@@ -1,8 +1,409 @@
 {
   "schema_version": "1.0",
   "project": "Ngân hàng 250 câu hỏi trắc nghiệm – Thị trường chứng khoán",
-  "note": "Tệp khởi tạo để lưu đáp án chuẩn và kết quả làm bài. Chưa có câu hỏi/đáp án nào được tạo.",
-  "answer_key": [],
+  "note": "Đáp án chuẩn Chương 1 đã được nhập. Các câu từ chương khác sẽ được bổ sung sau khi hoàn tất từng chương. user_attempts và results để trống cho đến khi người học làm bài.",
+  "answer_key": [
+    {
+      "question_id": "C1-001",
+      "chapter": 1,
+      "topic": "Khái niệm thị trường chứng khoán",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.1, tr. 3"
+    },
+    {
+      "question_id": "C1-002",
+      "chapter": 1,
+      "topic": "Phân loại theo hàng hóa",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 4"
+    },
+    {
+      "question_id": "C1-003",
+      "chapter": 1,
+      "topic": "Phân loại theo luân chuyển vốn",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 5"
+    },
+    {
+      "question_id": "C1-004",
+      "chapter": 1,
+      "topic": "Phân loại theo phương thức tổ chức",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 6–7"
+    },
+    {
+      "question_id": "C1-005",
+      "chapter": 1,
+      "topic": "Tổ chức phát hành",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-006",
+      "chapter": 1,
+      "topic": "Nhà đầu tư",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-007",
+      "chapter": 1,
+      "topic": "Cơ quan quản lý/giám sát",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-008",
+      "chapter": 1,
+      "topic": "Tổ chức trung gian",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-009",
+      "chapter": 1,
+      "topic": "Tổ chức liên quan",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-010",
+      "chapter": 1,
+      "topic": "Thị trường sơ cấp",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 5"
+    },
+    {
+      "question_id": "C1-011",
+      "chapter": 1,
+      "topic": "Thị trường thứ cấp",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 5"
+    },
+    {
+      "question_id": "C1-012",
+      "chapter": 1,
+      "topic": "Vai trò huy động vốn",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9"
+    },
+    {
+      "question_id": "C1-013",
+      "chapter": 1,
+      "topic": "Vai trò tạo lựa chọn đầu tư",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9–10"
+    },
+    {
+      "question_id": "C1-014",
+      "chapter": 1,
+      "topic": "Hạn chế – giao dịch nội gián",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 10"
+    },
+    {
+      "question_id": "C1-015",
+      "chapter": 1,
+      "topic": "Hạn chế – tin đồn sai lệch",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 10"
+    },
+    {
+      "question_id": "C1-016",
+      "chapter": 1,
+      "topic": "Ba tiêu chí phân loại",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 4–7"
+    },
+    {
+      "question_id": "C1-017",
+      "chapter": 1,
+      "topic": "Vai trò tổ chức phát hành",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-018",
+      "chapter": 1,
+      "topic": "Phân biệt các tiêu chí phân loại",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 4–7"
+    },
+    {
+      "question_id": "C1-019",
+      "chapter": 1,
+      "topic": "Vai trò tổ chức trung gian",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-020",
+      "chapter": 1,
+      "topic": "Vai trò đối với nền kinh tế",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9"
+    },
+    {
+      "question_id": "C1-021",
+      "chapter": 1,
+      "topic": "Môi trường đầu tư",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9–10"
+    },
+    {
+      "question_id": "C1-022",
+      "chapter": 1,
+      "topic": "Đánh giá hiệu quả doanh nghiệp",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9"
+    },
+    {
+      "question_id": "C1-023",
+      "chapter": 1,
+      "topic": "Vai trò và hạn chế",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9–10"
+    },
+    {
+      "question_id": "C1-024",
+      "chapter": 1,
+      "topic": "Tin đồn sai lệch",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 10"
+    },
+    {
+      "question_id": "C1-025",
+      "chapter": 1,
+      "topic": "Phân biệt nhóm chủ thể",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-026",
+      "chapter": 1,
+      "topic": "Kết hợp tiêu chí phân loại",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 4–7"
+    },
+    {
+      "question_id": "C1-027",
+      "chapter": 1,
+      "topic": "Sơ cấp và thứ cấp",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 5"
+    },
+    {
+      "question_id": "C1-028",
+      "chapter": 1,
+      "topic": "Vai trò và giới hạn",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9–10"
+    },
+    {
+      "question_id": "C1-029",
+      "chapter": 1,
+      "topic": "Tổ chức liên quan",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-030",
+      "chapter": 1,
+      "topic": "Tổ chức phát hành và nhà đầu tư",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-031",
+      "chapter": 1,
+      "topic": "Xác định thị trường sơ cấp",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 5"
+    },
+    {
+      "question_id": "C1-032",
+      "chapter": 1,
+      "topic": "Xác định thị trường thứ cấp",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 5"
+    },
+    {
+      "question_id": "C1-033",
+      "chapter": 1,
+      "topic": "Phân loại trái phiếu",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 4"
+    },
+    {
+      "question_id": "C1-034",
+      "chapter": 1,
+      "topic": "Phân loại chứng khoán phái sinh",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 4"
+    },
+    {
+      "question_id": "C1-035",
+      "chapter": 1,
+      "topic": "Nhận diện tổ chức trung gian",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-036",
+      "chapter": 1,
+      "topic": "Nhận diện cơ quan quản lý",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-037",
+      "chapter": 1,
+      "topic": "Nhận diện tổ chức liên quan",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-038",
+      "chapter": 1,
+      "topic": "Vai trò huy động vốn",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9"
+    },
+    {
+      "question_id": "C1-039",
+      "chapter": 1,
+      "topic": "Vai trò tạo môi trường đầu tư",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9–10"
+    },
+    {
+      "question_id": "C1-040",
+      "chapter": 1,
+      "topic": "Giao dịch nội gián",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 10"
+    },
+    {
+      "question_id": "C1-041",
+      "chapter": 1,
+      "topic": "Tin đồn sai lệch",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 10"
+    },
+    {
+      "question_id": "C1-042",
+      "chapter": 1,
+      "topic": "Phân loại theo phương thức tổ chức",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 6–7"
+    },
+    {
+      "question_id": "C1-043",
+      "chapter": 1,
+      "topic": "Nhận diện OTC",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 6–7"
+    },
+    {
+      "question_id": "C1-044",
+      "chapter": 1,
+      "topic": "Phân biệt giao dịch sơ cấp/thứ cấp",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 5"
+    },
+    {
+      "question_id": "C1-045",
+      "chapter": 1,
+      "topic": "Phân loại chủ thể trong tình huống",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-046",
+      "chapter": 1,
+      "topic": "Kết hợp ba tiêu chí phân loại",
+      "difficulty": "high_application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 4–7"
+    },
+    {
+      "question_id": "C1-047",
+      "chapter": 1,
+      "topic": "Kết hợp tiêu chí trong giao dịch OTC",
+      "difficulty": "high_application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2, tr. 4–7"
+    },
+    {
+      "question_id": "C1-048",
+      "chapter": 1,
+      "topic": "Phân biệt vai trò chủ thể",
+      "difficulty": "high_application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.3, tr. 8"
+    },
+    {
+      "question_id": "C1-049",
+      "chapter": 1,
+      "topic": "Đánh giá tình huống nhiều hạn chế",
+      "difficulty": "high_application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.4, tr. 9–10"
+    },
+    {
+      "question_id": "C1-050",
+      "chapter": 1,
+      "topic": "Tổng hợp sơ cấp, thứ cấp và vai trò thị trường",
+      "difficulty": "high_application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2 và 1.4, tr. 5, 9–10"
+    }
+  ],
   "user_attempts": [],
   "results": [],
   "question_schema": {
