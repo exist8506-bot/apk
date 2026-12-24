@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "Ngân hàng 250 câu hỏi trắc nghiệm – Thị trường chứng khoán",
-  "note": "Đáp án chuẩn Chương 1 và Chương 3 đã được nhập. Các chương còn lại sẽ được bổ sung sau khi hoàn tất từng chương. user_attempts và results để trống cho đến khi người học làm bài.",
+  "note": "Đáp án chuẩn Chương 1, Chương 3 và Chương 4 đã được nhập. Các chương còn lại sẽ được bổ sung sau khi hoàn tất từng chương. user_attempts và results để trống cho đến khi người học làm bài.",
   "answer_key": [
     {
       "question_id": "C1-001",
@@ -802,6 +802,406 @@
       "difficulty": "high_application",
       "correct_answer": "D",
       "source_reference": "Chuong 3 (moi).pdf, tr. 51"
+    },
+    {
+      "question_id": "C4-001",
+      "chapter": 4,
+      "topic": "Khái niệm cổ phiếu",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 3"
+    },
+    {
+      "question_id": "C4-002",
+      "chapter": 4,
+      "topic": "Cổ đông",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 3"
+    },
+    {
+      "question_id": "C4-003",
+      "chapter": 4,
+      "topic": "Đặc điểm về kỳ hạn",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 4–5"
+    },
+    {
+      "question_id": "C4-004",
+      "chapter": 4,
+      "topic": "Cổ tức",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 4"
+    },
+    {
+      "question_id": "C4-005",
+      "chapter": 4,
+      "topic": "Quyền chuyển nhượng",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 5"
+    },
+    {
+      "question_id": "C4-006",
+      "chapter": 4,
+      "topic": "Phân loại cổ phiếu",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 6"
+    },
+    {
+      "question_id": "C4-007",
+      "chapter": 4,
+      "topic": "Cổ phiếu ưu đãi",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 7–8"
+    },
+    {
+      "question_id": "C4-008",
+      "chapter": 4,
+      "topic": "Cổ phiếu phổ thông",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 9"
+    },
+    {
+      "question_id": "C4-009",
+      "chapter": 4,
+      "topic": "Cổ phiếu quỹ",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 11"
+    },
+    {
+      "question_id": "C4-010",
+      "chapter": 4,
+      "topic": "Cổ phiếu đang lưu hành",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 11"
+    },
+    {
+      "question_id": "C4-011",
+      "chapter": 4,
+      "topic": "Công ty tăng trưởng",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 12"
+    },
+    {
+      "question_id": "C4-012",
+      "chapter": 4,
+      "topic": "Công ty phòng vệ",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 13"
+    },
+    {
+      "question_id": "C4-013",
+      "chapter": 4,
+      "topic": "Công ty chu kỳ",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 14"
+    },
+    {
+      "question_id": "C4-014",
+      "chapter": 4,
+      "topic": "Công ty đầu cơ và cổ phiếu đầu cơ",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 15"
+    },
+    {
+      "question_id": "C4-015",
+      "chapter": 4,
+      "topic": "Các loại giá trị",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 16–17"
+    },
+    {
+      "question_id": "C4-016",
+      "chapter": 4,
+      "topic": "Giá trị sổ sách cổ phiếu",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 17"
+    },
+    {
+      "question_id": "C4-017",
+      "chapter": 4,
+      "topic": "Giá trị thị trường và giá trị sổ sách",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 18"
+    },
+    {
+      "question_id": "C4-018",
+      "chapter": 4,
+      "topic": "Giá trị nội tại",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 17–20"
+    },
+    {
+      "question_id": "C4-019",
+      "chapter": 4,
+      "topic": "Quy trình định giá cổ phiếu",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 21"
+    },
+    {
+      "question_id": "C4-020",
+      "chapter": 4,
+      "topic": "Quyết định theo giá trị nội tại",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 22"
+    },
+    {
+      "question_id": "C4-021",
+      "chapter": 4,
+      "topic": "Cổ phiếu ưu đãi và trái phiếu vĩnh cửu",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 7–8, 25"
+    },
+    {
+      "question_id": "C4-022",
+      "chapter": 4,
+      "topic": "Công ty tăng trưởng và cổ phiếu tăng trưởng",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 12"
+    },
+    {
+      "question_id": "C4-023",
+      "chapter": 4,
+      "topic": "Cổ phiếu phòng vệ",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 13"
+    },
+    {
+      "question_id": "C4-024",
+      "chapter": 4,
+      "topic": "Cổ phiếu chu kỳ",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 14"
+    },
+    {
+      "question_id": "C4-025",
+      "chapter": 4,
+      "topic": "Cổ phiếu đầu cơ",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 15"
+    },
+    {
+      "question_id": "C4-026",
+      "chapter": 4,
+      "topic": "Thu nhập kỳ vọng từ cổ phiếu",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 24"
+    },
+    {
+      "question_id": "C4-027",
+      "chapter": 4,
+      "topic": "Phương pháp định giá cổ phiếu phổ thông",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 27"
+    },
+    {
+      "question_id": "C4-028",
+      "chapter": 4,
+      "topic": "Mô hình Gordon",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 30"
+    },
+    {
+      "question_id": "C4-029",
+      "chapter": 4,
+      "topic": "Ưu và nhược điểm DDM",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 42"
+    },
+    {
+      "question_id": "C4-030",
+      "chapter": 4,
+      "topic": "Hệ số P/E ổn định",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 44"
+    },
+    {
+      "question_id": "C4-031",
+      "chapter": 4,
+      "topic": "Tính giá trị sổ sách trên mỗi cổ phiếu",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 17"
+    },
+    {
+      "question_id": "C4-032",
+      "chapter": 4,
+      "topic": "Tính số cổ phiếu đang lưu hành",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 11"
+    },
+    {
+      "question_id": "C4-033",
+      "chapter": 4,
+      "topic": "Định giá cổ phiếu ưu đãi",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 25–26"
+    },
+    {
+      "question_id": "C4-034",
+      "chapter": 4,
+      "topic": "Tính giá theo mô hình Gordon",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 30–31"
+    },
+    {
+      "question_id": "C4-035",
+      "chapter": 4,
+      "topic": "Tác động của thay đổi k trong Gordon",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 32"
+    },
+    {
+      "question_id": "C4-036",
+      "chapter": 4,
+      "topic": "Tác động của thay đổi g trong Gordon",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 32"
+    },
+    {
+      "question_id": "C4-037",
+      "chapter": 4,
+      "topic": "Định giá theo P/E bình quân ngành",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 43"
+    },
+    {
+      "question_id": "C4-038",
+      "chapter": 4,
+      "topic": "Tính tỷ lệ lợi tức yêu cầu theo CAPM",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 41"
+    },
+    {
+      "question_id": "C4-039",
+      "chapter": 4,
+      "topic": "Tính tỷ lệ lợi nhuận giữ lại",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 39–40"
+    },
+    {
+      "question_id": "C4-040",
+      "chapter": 4,
+      "topic": "Tính EPS",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 39"
+    },
+    {
+      "question_id": "C4-041",
+      "chapter": 4,
+      "topic": "Tính tốc độ tăng trưởng",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 40"
+    },
+    {
+      "question_id": "C4-042",
+      "chapter": 4,
+      "topic": "Tính P/E tăng trưởng ổn định",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 44, 47"
+    },
+    {
+      "question_id": "C4-043",
+      "chapter": 4,
+      "topic": "Tác động của k đến P/E",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 44, 47"
+    },
+    {
+      "question_id": "C4-044",
+      "chapter": 4,
+      "topic": "Tác động của g đến P/E",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 44, 47"
+    },
+    {
+      "question_id": "C4-045",
+      "chapter": 4,
+      "topic": "Định giá khi mua rồi bán lại",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 36–37"
+    },
+    {
+      "question_id": "C4-046",
+      "chapter": 4,
+      "topic": "Định giá cổ phiếu tăng trưởng nhiều giai đoạn",
+      "difficulty": "high_application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 33–34"
+    },
+    {
+      "question_id": "C4-047",
+      "chapter": 4,
+      "topic": "Tính giá trị cơ hội tăng trưởng PVGO",
+      "difficulty": "high_application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 51–52"
+    },
+    {
+      "question_id": "C4-048",
+      "chapter": 4,
+      "topic": "PVGO khi ROE thấp hơn tỷ lệ lợi tức yêu cầu",
+      "difficulty": "high_application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 51–53"
+    },
+    {
+      "question_id": "C4-049",
+      "chapter": 4,
+      "topic": "Phân tích hiệu quả tái đầu tư",
+      "difficulty": "high_application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 12, 48–52"
+    },
+    {
+      "question_id": "C4-050",
+      "chapter": 4,
+      "topic": "Quyết định đầu tư theo giá trị nội tại và thị trường",
+      "difficulty": "high_application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 4 [Compatibility Mode]-1.pdf, tr. 21–22"
     }
   ],
   "user_attempts": [],
