@@ -68,13 +68,14 @@
       "limitation": "Cần phân biệt payoff, lãi/lỗ sau phí và quy mô hợp đồng."
     }
   ],
-  "current_phase": "phase_2_chapter_1_completed_waiting_for_user_review",
-  "current_status": "chapter_1_50_questions_created_saved_and_quality_checked",
-  "questions_created": 50,
+  "current_phase": "phase_2_chapter_3_completed_waiting_for_user_review",
+  "current_status": "chapter_3_50_questions_created_saved_and_quality_checked",
+  "questions_created": 100,
   "completed_chapters": [
-    1
+    1,
+    3
   ],
-  "next_action": "Chờ người học rà soát 50 câu Chương 1. Khi người học nhắn TIẾP, soạn 50 câu Chương 3.",
+  "next_action": "Chờ người học rà soát 50 câu Chương 3. Khi người học nhắn TIẾP, soạn 50 câu Chương 4.",
   "quality_checks": {
     "source_review": "completed_for_uploaded_chapters",
     "outline": "completed",
@@ -86,7 +87,13 @@
     "duplicate_check": "reviewed_for_repeated_stems_and_concepts; continue cross-chapter check later",
     "future_chapters_answer_key_validation": "pending",
     "future_chapters_explanation_validation": "pending",
-    "future_chapters_difficulty_distribution": "pending"
+    "future_chapters_difficulty_distribution": "pending",
+    "chapter_3_source_grounding": "checked_against_Chuong_3_moi_pdf_pages_3_to_57",
+    "chapter_3_answer_key": "50 entries saved; A=12, B=12, C=13, D=13",
+    "chapter_3_difficulty_distribution": "15 recognition; 15 understanding; 15 application; 5 high_application",
+    "chapter_3_explanations": "each question includes a correct-answer explanation and a rationale for all distractors",
+    "chapter_3_krx_handling": "questions explicitly distinguish KRX instructions from current-system comparison columns; operational values are stated as values in the supplied PDF",
+    "chapter_3_calculation_review": "tick-size, price-limit, margin and short-sale calculations checked with stated assumptions"
   },
   "last_updated": "2026-12-24"
 }
