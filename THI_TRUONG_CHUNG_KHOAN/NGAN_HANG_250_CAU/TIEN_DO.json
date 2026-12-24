@@ -87,7 +87,7 @@
     "chapter_1_difficulty_distribution": "15 recognition; 15 understanding; 15 application; 5 high_application",
     "chapter_1_explanations": "each question includes correct-answer and four-option rationale",
     "chapter_1_scope_limit": "only sections 1.1–1.4 used; sections 1.5–1.7 omitted because absent from supplied PDF",
-    "duplicate_check": "reviewed_for_repeated_stems_and_concepts; continue cross-chapter check later",
+    "duplicate_check": "cross_chapter_stem_screen_completed: parsed 250 question stems across chapters 1, 3, 4, 5, 6; 0 exact duplicate stems; similar scenario pairs were reviewed and retained only where they test distinct positions, expiry-price outcomes, or changed model inputs.",
     "future_chapters_answer_key_validation": "pending",
     "future_chapters_explanation_validation": "pending",
     "future_chapters_difficulty_distribution": "pending",
@@ -115,7 +115,8 @@
     "chapter_6_explanations": "each question includes correct-answer explanation and rationale for all three distractors",
     "chapter_6_calculation_review": "option premium × contract size, call/put payoff and net profit, short call/put outcomes, AMP call/put examples and CBA protective-put/covered-call examples checked",
     "chapter_6_scope_controls": "separated exercise value from net profit after premium; stated per-share amounts and 1,000-share contract size where applicable; did not add pricing models not present in the supplied slides",
-    "final_cross_chapter_audit": "pending_full_review_of_all_250_question_stems_and_options"
+    "final_cross_chapter_audit": "completed_for_question_counts_answer_keys_difficulty_distribution_and_stem_duplicates; all five available chapters have 50 stems and 50 answer keys; no exact duplicate stems detected; similarity-screen variants manually reviewed.",
+    "final_answer_key_validation": "250 answer-key entries; exactly 50 entries each for chapters 1, 3, 4, 5, 6; chapter 6 key-to-question mapping verified"
   },
   "last_updated": "2026-12-24"
 }
