@@ -17,3 +17,12 @@
 - Ghi rõ các mức thời gian, bước giá, biên độ và tỷ lệ ký quỹ là “theo tài liệu”, không khẳng định là quy định hiện hành.
 - Tổng tiến độ: 100/250 câu; Chương 1 và Chương 3 hoàn tất; Chương 2 vẫn để trống.
 - Chờ người học rà soát Chương 3; chỉ chuyển sang Chương 4 khi người học nhắn **TIẾP**.
+
+## 2026-12-24 – Hoàn tất Chương 4
+- Tạo 50 câu Chương 4 trong `CHUONG_4_50_CAU.md`, bao phủ khái niệm/đặc điểm/phân loại cổ phiếu, các loại công ty và cổ phiếu, giá trị sổ sách/thị trường/nội tại, quy trình định giá, DDM/Gordon, EPS, ROE, tỷ lệ giữ lại, CAPM, P/E và PVGO.
+- Cơ cấu Chương 4: 15 nhận biết, 15 thông hiểu, 15 vận dụng, 5 vận dụng cao.
+- Phân bố đáp án Chương 4: A=13, B=12, C=13, D=12; đáp án đã ghép vào `DAP_AN.json`.
+- Các phép tính định giá cổ phiếu ưu đãi, Gordon, CAPM, EPS, tỷ lệ giữ lại, P/E, PVGO và ví dụ tăng trưởng hai giai đoạn đã được kiểm tra lại.
+- Không yêu cầu công thức P/CF và P/S vì PDF chỉ liệt kê tên phương pháp; không tự suy diễn công thức tăng trưởng nhiều giai đoạn ở phần ký hiệu chưa rõ.
+- Tổng tiến độ: 150/250 câu; Chương 1, 3 và 4 hoàn tất; Chương 2 vẫn để trống.
+- Chờ người học rà soát Chương 4; chỉ chuyển sang Chương 5 khi người học nhắn **TIẾP**.
