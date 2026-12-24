@@ -35,3 +35,14 @@
 - Ghi chú lỗi ngày tháng không nhất quán tại trang 25; câu hỏi chỉ sử dụng số ngày tích lũy và phép tính được nêu, không dựa vào dòng ngày tháng lỗi.
 - Tổng tiến độ: 200/250 câu; Chương 1, 3, 4 và 5 hoàn tất; Chương 2 vẫn để trống.
 - Chờ người học rà soát Chương 5; chỉ chuyển sang Chương 6 khi người học nhắn **TIẾP**.
+
+
+## 2026-12-24 – Hoàn tất Chương 6 và đủ 250 câu
+- Rà soát trực tiếp toàn bộ 26 trang PDF Chương 6; xem lại các bảng/đồ thị ITM/ATM/OTM và lời/lỗ call/put ở trang 12–13, 17–20.
+- Tạo 50 câu Chương 6 trong CHUONG_6_50_CAU.md, bao phủ mục 6.1–6.4: chứng khoán phái sinh, hợp đồng quyền chọn, phân loại quyền chọn, payoff/lời lỗ và ứng dụng.
+- Cơ cấu Chương 6: 15 câu nhận biết, 15 thông hiểu, 15 vận dụng, 5 vận dụng cao.
+- Phân bố đáp án Chương 6: A=13, B=13, C=12, D=12; đã nhập 50 khóa đáp án vào DAP_AN.json.
+- Kiểm tra riêng việc phân biệt giá trị thực hiện với lời/lỗ sau phí; rà lại tổng phí theo contract size, lời/lỗ call/put và các ví dụ AMP/CBA.
+- Tạo BANG_DAP_AN_250_CAU.md để tra nhanh toàn bộ 250 đáp án.
+- Tổng tiến độ: 250/250 câu; các chương có PDF (1, 3, 4, 5, 6) đã hoàn tất; Chương 2 vẫn chờ tài liệu.
+- Bước tiếp theo: rà soát chéo toàn bộ 250 câu; khi có PDF Chương 2, xác nhận lại mục tiêu 300 hay 250 câu.
