@@ -23,9 +23,10 @@ Dự án xây dựng bộ câu hỏi trắc nghiệm dựa trên tài liệu mô
 - `CHUONG_2_CHO_BO_SUNG/`: vùng trống chờ tài liệu Chương 2.
 - `CHUONG_1_50_CAU.md`: 50 câu Chương 1.
 - `CHUONG_3_50_CAU.md`: 50 câu Chương 3.
+- `CHUONG_4_50_CAU.md`: 50 câu Chương 4.
 
 ## Tình trạng
-**Đã hoàn thành 100/250 câu (Chương 1 và Chương 3).** Nội dung bám theo các PDF đã cung cấp. Các quy định có thể thay đổi theo thời gian được ghi rõ là nội dung “theo tài liệu”. Chương tiếp theo sẽ được soạn sau khi người học rà soát và nhắn **TIẾP**.
+**Đã hoàn thành 150/250 câu (Chương 1, 3 và 4).** Các câu hỏi bám theo PDF đã cung cấp; các công thức hoặc phương pháp không được trình bày rõ trong tài liệu không được tự bổ sung. Chương tiếp theo sẽ được soạn sau khi người học rà soát và nhắn **TIẾP**.
 
 Repository: [exist8506-bot/apk](https://github.com/exist8506-bot/apk)  
 Thư mục dự án: [THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU](https://github.com/exist8506-bot/apk/tree/main/THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU)
