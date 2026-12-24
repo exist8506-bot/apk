@@ -1,0 +1,57 @@
+{
+  "project": "Ngân hàng 250 câu hỏi trắc nghiệm – Thị trường chứng khoán",
+  "repository": "exist8506-bot/apk",
+  "branch": "main",
+  "target_total_questions": 250,
+  "target_chapters": 5,
+  "per_chapter": {
+    "total": 50,
+    "recognition": 15,
+    "understanding": 15,
+    "application": 15,
+    "high_application": 5
+  },
+  "source_inventory": [
+    {
+      "chapter": 1,
+      "file": "Chuong 1 [Compatibility Mode].pdf",
+      "status": "uploaded_pending_full_analysis"
+    },
+    {
+      "chapter": 3,
+      "file": "Chuong 3 (moi).pdf",
+      "status": "uploaded_pending_full_analysis"
+    },
+    {
+      "chapter": 4,
+      "file": "Chuong 4 [Compatibility Mode]-1.pdf",
+      "status": "uploaded_pending_full_analysis"
+    },
+    {
+      "chapter": 5,
+      "file": "Chuong 5.pdf",
+      "status": "uploaded_pending_full_analysis"
+    },
+    {
+      "chapter": 6,
+      "file": "Chuong 6-1.pdf",
+      "status": "uploaded_pending_full_analysis"
+    }
+  ],
+  "missing_source": "Chương 2 chưa có trong các tệp đã nhận",
+  "scope_confirmation_required": true,
+  "current_phase": "phase_1_source_analysis",
+  "current_status": "project_initialized_waiting_for_scope_confirmation_and_full_source_review",
+  "questions_created": 0,
+  "completed_chapters": [],
+  "next_action": "Xác nhận phạm vi 5 chương: 1,3,4,5,6 hoặc bổ sung tài liệu Chương 2; sau đó hoàn tất phân tích nguồn trước khi soạn câu hỏi.",
+  "quality_checks": {
+    "source_grounding": "pending",
+    "answer_key_validation": "pending",
+    "explanation_validation": "pending",
+    "difficulty_distribution": "pending",
+    "duplicate_check": "pending",
+    "answer_letter_balance": "pending"
+  },
+  "last_updated": "2026-12-24"
+}
