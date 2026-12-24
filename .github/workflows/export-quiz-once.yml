@@ -1,0 +1,21 @@
+name: Export standalone securities quiz
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/export-quiz-once.yml"
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Package standalone HTML
+        uses: actions/upload-artifact@v4
+        with:
+          name: securities-market-quiz-html
+          path: THI_TRUONG_CHUNG_KHOAN/WEB_APP_TRAC_NGHIEM/index.html
+          if-no-files-found: error
+          retention-days: 1
