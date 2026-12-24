@@ -21,10 +21,11 @@ Dự án xây dựng bộ câu hỏi trắc nghiệm dựa trên tài liệu mô
 - `TIEN_DO.json`: tình trạng tiến độ và checklist chất lượng.
 - `CHANGELOG.md`: nhật ký thay đổi.
 - `CHUONG_2_CHO_BO_SUNG/`: vùng trống chờ tài liệu Chương 2.
-- `CHUONG_1_50_CAU.md`: 50 câu Chương 1 có giải thích đáp án và phương án nhiễu.
+- `CHUONG_1_50_CAU.md`: 50 câu Chương 1.
+- `CHUONG_3_50_CAU.md`: 50 câu Chương 3.
 
 ## Tình trạng
-**Đã hoàn thành 50/250 câu (Chương 1).** Câu hỏi chỉ dùng nội dung thực có trong các mục 1.1–1.4 của PDF Chương 1; không dùng nội dung chưa có của mục 1.5–1.7. Chương tiếp theo sẽ được soạn sau khi người học rà soát và nhắn **TIẾP**.
+**Đã hoàn thành 100/250 câu (Chương 1 và Chương 3).** Nội dung bám theo các PDF đã cung cấp. Các quy định có thể thay đổi theo thời gian được ghi rõ là nội dung “theo tài liệu”. Chương tiếp theo sẽ được soạn sau khi người học rà soát và nhắn **TIẾP**.
 
 Repository: [exist8506-bot/apk](https://github.com/exist8506-bot/apk)  
 Thư mục dự án: [THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU](https://github.com/exist8506-bot/apk/tree/main/THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU)
