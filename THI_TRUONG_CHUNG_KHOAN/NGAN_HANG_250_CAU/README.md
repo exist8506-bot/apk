@@ -24,9 +24,10 @@ Dự án xây dựng bộ câu hỏi trắc nghiệm dựa trên tài liệu mô
 - `CHUONG_1_50_CAU.md`: 50 câu Chương 1.
 - `CHUONG_3_50_CAU.md`: 50 câu Chương 3.
 - `CHUONG_4_50_CAU.md`: 50 câu Chương 4.
+- `CHUONG_5_50_CAU.md`: 50 câu Chương 5.
 
 ## Tình trạng
-**Đã hoàn thành 150/250 câu (Chương 1, 3 và 4).** Các câu hỏi bám theo PDF đã cung cấp; các công thức hoặc phương pháp không được trình bày rõ trong tài liệu không được tự bổ sung. Chương tiếp theo sẽ được soạn sau khi người học rà soát và nhắn **TIẾP**.
+**Đã hoàn thành 200/250 câu (Chương 1, 3, 4 và 5).** Chương 5 có câu hỏi tính toán về coupon, YTM, lãi tích tụ, lợi suất hiện hành, holding-period return, duration và convexity. Các quy ước kỳ trả coupon được ghi rõ trong đề bài. Chương tiếp theo sẽ được soạn sau khi người học rà soát và nhắn **TIẾP**.
 
 Repository: [exist8506-bot/apk](https://github.com/exist8506-bot/apk)  
 Thư mục dự án: [THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU](https://github.com/exist8506-bot/apk/tree/main/THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU)
