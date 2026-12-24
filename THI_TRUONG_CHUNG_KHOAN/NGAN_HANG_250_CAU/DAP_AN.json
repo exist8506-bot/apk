@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "Ngân hàng 250 câu hỏi trắc nghiệm – Thị trường chứng khoán",
-  "note": "Đáp án chuẩn Chương 1 đã được nhập. Các câu từ chương khác sẽ được bổ sung sau khi hoàn tất từng chương. user_attempts và results để trống cho đến khi người học làm bài.",
+  "note": "Đáp án chuẩn Chương 1 và Chương 3 đã được nhập. Các chương còn lại sẽ được bổ sung sau khi hoàn tất từng chương. user_attempts và results để trống cho đến khi người học làm bài.",
   "answer_key": [
     {
       "question_id": "C1-001",
@@ -402,6 +402,406 @@
       "difficulty": "high_application",
       "correct_answer": "B",
       "source_reference": "Chuong 1 [Compatibility Mode].pdf, mục 1.2 và 1.4, tr. 5, 9–10"
+    },
+    {
+      "question_id": "C3-001",
+      "chapter": 3,
+      "topic": "Hệ thống giao dịch",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 3"
+    },
+    {
+      "question_id": "C3-002",
+      "chapter": 3,
+      "topic": "Hệ thống chuyển lệnh",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 3"
+    },
+    {
+      "question_id": "C3-003",
+      "chapter": 3,
+      "topic": "Thành viên giao dịch",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 3"
+    },
+    {
+      "question_id": "C3-004",
+      "chapter": 3,
+      "topic": "Phương thức giao dịch tại các thị trường",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 4"
+    },
+    {
+      "question_id": "C3-005",
+      "chapter": 3,
+      "topic": "Khớp lệnh định kỳ",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 6"
+    },
+    {
+      "question_id": "C3-006",
+      "chapter": 3,
+      "topic": "Nguyên tắc xác định giá định kỳ",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 6"
+    },
+    {
+      "question_id": "C3-007",
+      "chapter": 3,
+      "topic": "Khớp lệnh liên tục",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 8"
+    },
+    {
+      "question_id": "C3-008",
+      "chapter": 3,
+      "topic": "Giao dịch thỏa thuận",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 9"
+    },
+    {
+      "question_id": "C3-009",
+      "chapter": 3,
+      "topic": "Thỏa thuận điện tử",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 9"
+    },
+    {
+      "question_id": "C3-010",
+      "chapter": 3,
+      "topic": "Lệnh giới hạn LO",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 12"
+    },
+    {
+      "question_id": "C3-011",
+      "chapter": 3,
+      "topic": "Lệnh thị trường MTL",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 16"
+    },
+    {
+      "question_id": "C3-012",
+      "chapter": 3,
+      "topic": "Đơn vị giao dịch HOSE",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 39"
+    },
+    {
+      "question_id": "C3-013",
+      "chapter": 3,
+      "topic": "Đơn vị yết giá cổ phiếu",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 40"
+    },
+    {
+      "question_id": "C3-014",
+      "chapter": 3,
+      "topic": "Biên độ dao động HOSE",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 42"
+    },
+    {
+      "question_id": "C3-015",
+      "chapter": 3,
+      "topic": "Bán khống",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 56"
+    },
+    {
+      "question_id": "C3-016",
+      "chapter": 3,
+      "topic": "Ưu tiên giá trong khớp lệnh định kỳ",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 7"
+    },
+    {
+      "question_id": "C3-017",
+      "chapter": 3,
+      "topic": "Chọn giá khi hòa tiêu chí định kỳ",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 6"
+    },
+    {
+      "question_id": "C3-018",
+      "chapter": 3,
+      "topic": "Ưu tiên trong khớp lệnh liên tục",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 8"
+    },
+    {
+      "question_id": "C3-019",
+      "chapter": 3,
+      "topic": "Giá khớp trong khớp lệnh liên tục",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 8"
+    },
+    {
+      "question_id": "C3-020",
+      "chapter": 3,
+      "topic": "Phần dư lệnh MTL",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 16"
+    },
+    {
+      "question_id": "C3-021",
+      "chapter": 3,
+      "topic": "Hiệu lực lệnh LO",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 12"
+    },
+    {
+      "question_id": "C3-022",
+      "chapter": 3,
+      "topic": "Sửa lệnh LO trên KRX",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 15, 30"
+    },
+    {
+      "question_id": "C3-023",
+      "chapter": 3,
+      "topic": "Thứ tự ưu tiên ATO/ATC theo KRX",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 18, 29"
+    },
+    {
+      "question_id": "C3-024",
+      "chapter": 3,
+      "topic": "Hiển thị ATO/ATC theo KRX",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 20–24, 29"
+    },
+    {
+      "question_id": "C3-025",
+      "chapter": 3,
+      "topic": "Đơn vị yết giá ETF",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 40"
+    },
+    {
+      "question_id": "C3-026",
+      "chapter": 3,
+      "topic": "Giá tham chiếu",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 41–42"
+    },
+    {
+      "question_id": "C3-027",
+      "chapter": 3,
+      "topic": "Giá đóng cửa",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 42"
+    },
+    {
+      "question_id": "C3-028",
+      "chapter": 3,
+      "topic": "Chỉ số VN-Index",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 43"
+    },
+    {
+      "question_id": "C3-029",
+      "chapter": 3,
+      "topic": "Tỷ lệ ký quỹ",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 51"
+    },
+    {
+      "question_id": "C3-030",
+      "chapter": 3,
+      "topic": "Bán khống và nghĩa vụ cổ tức",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 56"
+    },
+    {
+      "question_id": "C3-031",
+      "chapter": 3,
+      "topic": "Nhận diện khung giờ HOSE",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 28"
+    },
+    {
+      "question_id": "C3-032",
+      "chapter": 3,
+      "topic": "Nhận diện khung giờ ATC",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 28"
+    },
+    {
+      "question_id": "C3-033",
+      "chapter": 3,
+      "topic": "Tính số lượng lô chẵn",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 39"
+    },
+    {
+      "question_id": "C3-034",
+      "chapter": 3,
+      "topic": "Giới hạn khối lượng lệnh lô chẵn",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 39"
+    },
+    {
+      "question_id": "C3-035",
+      "chapter": 3,
+      "topic": "Xác định lô lớn",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 39"
+    },
+    {
+      "question_id": "C3-036",
+      "chapter": 3,
+      "topic": "Chọn bước giá cổ phiếu",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 40"
+    },
+    {
+      "question_id": "C3-037",
+      "chapter": 3,
+      "topic": "Chọn bước giá ETF",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 40"
+    },
+    {
+      "question_id": "C3-038",
+      "chapter": 3,
+      "topic": "Tính giá trần và giá sàn",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 41–42"
+    },
+    {
+      "question_id": "C3-039",
+      "chapter": 3,
+      "topic": "Chọn giá tham chiếu",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 42"
+    },
+    {
+      "question_id": "C3-040",
+      "chapter": 3,
+      "topic": "Tính vốn tự có trong giao dịch ký quỹ",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 52–53"
+    },
+    {
+      "question_id": "C3-041",
+      "chapter": 3,
+      "topic": "Tính tỷ suất lợi nhuận khi dùng tiền mặt",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 52–53"
+    },
+    {
+      "question_id": "C3-042",
+      "chapter": 3,
+      "topic": "Tính tỷ suất lợi nhuận khi dùng ký quỹ",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 53"
+    },
+    {
+      "question_id": "C3-043",
+      "chapter": 3,
+      "topic": "Tính số tiền vay ký quỹ",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 52–53"
+    },
+    {
+      "question_id": "C3-044",
+      "chapter": 3,
+      "topic": "Xác định thời điểm gọi ký quỹ",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 51"
+    },
+    {
+      "question_id": "C3-045",
+      "chapter": 3,
+      "topic": "Bán khống và chênh lệch giá",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 56"
+    },
+    {
+      "question_id": "C3-046",
+      "chapter": 3,
+      "topic": "Xử lý sửa lệnh LO theo KRX",
+      "difficulty": "high_application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 15, 30"
+    },
+    {
+      "question_id": "C3-047",
+      "chapter": 3,
+      "topic": "Ưu tiên ATO so với LO giá trần theo KRX",
+      "difficulty": "high_application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 18–19, 29"
+    },
+    {
+      "question_id": "C3-048",
+      "chapter": 3,
+      "topic": "Kết hợp MTL và bước giá",
+      "difficulty": "high_application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 16, 40"
+    },
+    {
+      "question_id": "C3-049",
+      "chapter": 3,
+      "topic": "Tính ngưỡng gọi ký quỹ",
+      "difficulty": "high_application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 51, 54"
+    },
+    {
+      "question_id": "C3-050",
+      "chapter": 3,
+      "topic": "Đánh giá tài khoản ký quỹ tổng hợp",
+      "difficulty": "high_application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 3 (moi).pdf, tr. 51"
     }
   ],
   "user_attempts": [],
