@@ -1,9 +1,11 @@
 # Nhật ký thay đổi
 
-## 2026-12-24 – Hoàn tất giai đoạn phân tích nguồn
+## 2026-12-24 – Hoàn tất phân tích và tạo Chương 1
 - Xác nhận phạm vi hiện tại gồm 5 chương có PDF: 1, 3, 4, 5, 6; mục tiêu 50 câu/chương = 250 câu.
 - Chừa riêng thư mục Chương 2 để người học bổ sung sau; chưa đưa Chương 2 vào nội dung hoặc đáp án.
-- Rà soát nội dung, bảng, công thức và ví dụ quan trọng trong 5 PDF; cập nhật đề cương chi tiết và giới hạn nguồn.
-- Ghi chú các điểm thiếu/không rõ: Chương 1 thiếu nội dung 1.5–1.7; Chương 3 có số mục lặp và phần KRX so sánh với hệ thống cũ; Chương 4 có phần phương pháp chỉ liệt kê và công thức tăng trưởng nhiều giai đoạn cần thận trọng; Chương 5 có lỗi ngày tháng ở ví dụ lãi tích tụ; Chương 6 cần phân biệt giá trị thực hiện, phí và lãi/lỗ.
-- Cập nhật tiến độ sang trạng thái chờ người học xem đề cương.
-- Chưa soạn câu hỏi; tổng số câu vẫn là 0/250.
+- Rà soát 5 PDF và cập nhật đề cương chi tiết, kèm giới hạn nguồn và điểm cần thận trọng.
+- Tạo 50 câu Chương 1 trong `CHUONG_1_50_CAU.md`, chỉ sử dụng nội dung mục 1.1–1.4 (tr. 3–10).
+- Cơ cấu câu Chương 1: 15 nhận biết, 15 thông hiểu, 15 vận dụng, 5 vận dụng cao.
+- Phân bố đáp án Chương 1: A=13, B=13, C=12, D=12; lưu đáp án chuẩn vào `DAP_AN.json`.
+- Tổng tiến độ: 50/250 câu; Chương 1 hoàn tất; Chương 2 vẫn để trống.
+- Chờ người học rà soát Chương 1; chỉ chuyển sang Chương 3 khi người học nhắn **TIẾP**.
