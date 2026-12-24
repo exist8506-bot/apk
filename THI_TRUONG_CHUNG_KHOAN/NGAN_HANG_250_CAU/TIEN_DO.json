@@ -30,7 +30,7 @@
       "chapter": 1,
       "file": "Chuong 1 [Compatibility Mode].pdf",
       "pages": 10,
-      "status": "read_and_reviewed",
+      "status": "read_and_reviewed_and_questioned",
       "limitation": "Mục lục có 1.5–1.7 nhưng nội dung PDF chỉ có đến 1.4."
     },
     {
@@ -68,19 +68,25 @@
       "limitation": "Cần phân biệt payoff, lãi/lỗ sau phí và quy mô hợp đồng."
     }
   ],
-  "current_phase": "phase_1_analysis_completed_waiting_for_tiep",
-  "current_status": "outline_completed_waiting_for_user_review",
-  "questions_created": 0,
-  "completed_chapters": [],
-  "next_action": "Chờ người học xem đề cương. Khi người học nhắn TIẾP, soạn 50 câu Chương 1 từ nội dung thực có (mục 1.1–1.4).",
+  "current_phase": "phase_2_chapter_1_completed_waiting_for_user_review",
+  "current_status": "chapter_1_50_questions_created_saved_and_quality_checked",
+  "questions_created": 50,
+  "completed_chapters": [
+    1
+  ],
+  "next_action": "Chờ người học rà soát 50 câu Chương 1. Khi người học nhắn TIẾP, soạn 50 câu Chương 3.",
   "quality_checks": {
     "source_review": "completed_for_uploaded_chapters",
     "outline": "completed",
-    "answer_key_validation": "pending_questions",
-    "explanation_validation": "pending_questions",
-    "difficulty_distribution": "pending_questions",
-    "duplicate_check": "pending_questions",
-    "answer_letter_balance": "pending_questions"
+    "chapter_1_source_grounding": "checked_against_chapter_1_pages_3_to_10",
+    "chapter_1_answer_key": "50_entries_saved; A=13, B=13, C=12, D=12",
+    "chapter_1_difficulty_distribution": "15 recognition; 15 understanding; 15 application; 5 high_application",
+    "chapter_1_explanations": "each question includes correct-answer and four-option rationale",
+    "chapter_1_scope_limit": "only sections 1.1–1.4 used; sections 1.5–1.7 omitted because absent from supplied PDF",
+    "duplicate_check": "reviewed_for_repeated_stems_and_concepts; continue cross-chapter check later",
+    "future_chapters_answer_key_validation": "pending",
+    "future_chapters_explanation_validation": "pending",
+    "future_chapters_difficulty_distribution": "pending"
   },
   "last_updated": "2026-12-24"
 }
