@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "Ngân hàng 250 câu hỏi trắc nghiệm – Thị trường chứng khoán",
-  "note": "Đáp án chuẩn Chương 1, 3, 4 và 5 đã được nhập. Chương 6 sẽ được bổ sung sau khi hoàn tất. user_attempts và results để trống cho đến khi người học làm bài.",
+  "note": "Đáp án chuẩn Chương 1, 3, 4, 5 và 6 đã được nhập (250 câu). Chương 2 vẫn để trống theo kế hoạch; user_attempts và results để trống cho đến khi người học làm bài.",
   "answer_key": [
     {
       "question_id": "C1-001",
@@ -1602,6 +1602,406 @@
       "difficulty": "high_application",
       "correct_answer": "B",
       "source_reference": "Chuong 5.pdf, tr. 54"
+    },
+    {
+      "question_id": "C6-001",
+      "chapter": 6,
+      "topic": "Khái niệm chứng khoán phái sinh",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.1, tr. 3"
+    },
+    {
+      "question_id": "C6-002",
+      "chapter": 6,
+      "topic": "Mục đích sử dụng chứng khoán phái sinh",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.1, tr. 3"
+    },
+    {
+      "question_id": "C6-003",
+      "chapter": 6,
+      "topic": "Các loại công cụ phái sinh",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.1, tr. 4"
+    },
+    {
+      "question_id": "C6-004",
+      "chapter": 6,
+      "topic": "Khái niệm hợp đồng quyền chọn",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 5"
+    },
+    {
+      "question_id": "C6-005",
+      "chapter": 6,
+      "topic": "Nghĩa vụ của người bán quyền chọn",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 6"
+    },
+    {
+      "question_id": "C6-006",
+      "chapter": 6,
+      "topic": "Phí quyền chọn (premium)",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 6, 9"
+    },
+    {
+      "question_id": "C6-007",
+      "chapter": 6,
+      "topic": "Ký hiệu thời gian trong hợp đồng quyền chọn",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 7"
+    },
+    {
+      "question_id": "C6-008",
+      "chapter": 6,
+      "topic": "Giá thực hiện (strike price)",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 7–8"
+    },
+    {
+      "question_id": "C6-009",
+      "chapter": 6,
+      "topic": "Ký hiệu giá tài sản cơ sở",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 7"
+    },
+    {
+      "question_id": "C6-010",
+      "chapter": 6,
+      "topic": "Ký hiệu giá call và put",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 7"
+    },
+    {
+      "question_id": "C6-011",
+      "chapter": 6,
+      "topic": "Tài sản cơ sở",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 5, 8"
+    },
+    {
+      "question_id": "C6-012",
+      "chapter": 6,
+      "topic": "Quy mô hợp đồng (contract size)",
+      "difficulty": "recognition",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 8"
+    },
+    {
+      "question_id": "C6-013",
+      "chapter": 6,
+      "topic": "Phí niêm yết theo đơn vị tài sản cơ sở",
+      "difficulty": "recognition",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 9"
+    },
+    {
+      "question_id": "C6-014",
+      "chapter": 6,
+      "topic": "Cổ tức và quyền biểu quyết",
+      "difficulty": "recognition",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 9"
+    },
+    {
+      "question_id": "C6-015",
+      "chapter": 6,
+      "topic": "Phân loại covered và naked options",
+      "difficulty": "recognition",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 14"
+    },
+    {
+      "question_id": "C6-016",
+      "chapter": 6,
+      "topic": "Quyền chọn kiểu châu Âu",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 10"
+    },
+    {
+      "question_id": "C6-017",
+      "chapter": 6,
+      "topic": "Quyền chọn kiểu Mỹ",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 10"
+    },
+    {
+      "question_id": "C6-018",
+      "chapter": 6,
+      "topic": "Trạng thái in-the-money",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 11"
+    },
+    {
+      "question_id": "C6-019",
+      "chapter": 6,
+      "topic": "Trạng thái at-the-money",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 11"
+    },
+    {
+      "question_id": "C6-020",
+      "chapter": 6,
+      "topic": "Trạng thái out-of-the-money",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 11"
+    },
+    {
+      "question_id": "C6-021",
+      "chapter": 6,
+      "topic": "Lời/lỗ khi mua quyền chọn mua",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 17"
+    },
+    {
+      "question_id": "C6-022",
+      "chapter": 6,
+      "topic": "Lời/lỗ khi mua quyền chọn bán",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 19"
+    },
+    {
+      "question_id": "C6-023",
+      "chapter": 6,
+      "topic": "Lời/lỗ khi bán quyền chọn mua",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 18"
+    },
+    {
+      "question_id": "C6-024",
+      "chapter": 6,
+      "topic": "Lời/lỗ khi bán quyền chọn bán",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 20"
+    },
+    {
+      "question_id": "C6-025",
+      "chapter": 6,
+      "topic": "Covered options và naked options",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 14"
+    },
+    {
+      "question_id": "C6-026",
+      "chapter": 6,
+      "topic": "Quyền cổ tức và quyền biểu quyết",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 9"
+    },
+    {
+      "question_id": "C6-027",
+      "chapter": 6,
+      "topic": "Quyền và nghĩa vụ của hai bên",
+      "difficulty": "understanding",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 6"
+    },
+    {
+      "question_id": "C6-028",
+      "chapter": 6,
+      "topic": "Lựa chọn không thực hiện quyền chọn",
+      "difficulty": "understanding",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 11, 17, 19"
+    },
+    {
+      "question_id": "C6-029",
+      "chapter": 6,
+      "topic": "Mục đích sử dụng quyền chọn",
+      "difficulty": "understanding",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 21"
+    },
+    {
+      "question_id": "C6-030",
+      "chapter": 6,
+      "topic": "Lựa chọn call/put theo kỳ vọng giá",
+      "difficulty": "understanding",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 21"
+    },
+    {
+      "question_id": "C6-031",
+      "chapter": 6,
+      "topic": "Tính tổng phí quyền chọn theo quy mô hợp đồng",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.2, tr. 9"
+    },
+    {
+      "question_id": "C6-032",
+      "chapter": 6,
+      "topic": "Tính lợi nhuận người mua call",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 17"
+    },
+    {
+      "question_id": "C6-033",
+      "chapter": 6,
+      "topic": "Tính điểm hòa vốn của call",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 17"
+    },
+    {
+      "question_id": "C6-034",
+      "chapter": 6,
+      "topic": "Lỗ của người mua call khi OTM",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 17"
+    },
+    {
+      "question_id": "C6-035",
+      "chapter": 6,
+      "topic": "Lời/lỗ người bán call",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 18"
+    },
+    {
+      "question_id": "C6-036",
+      "chapter": 6,
+      "topic": "Tính lời/lỗ người bán put",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 20"
+    },
+    {
+      "question_id": "C6-037",
+      "chapter": 6,
+      "topic": "Tính lời/lỗ người mua put",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 19"
+    },
+    {
+      "question_id": "C6-038",
+      "chapter": 6,
+      "topic": "Xác định lỗ tối đa của người mua put",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 19"
+    },
+    {
+      "question_id": "C6-039",
+      "chapter": 6,
+      "topic": "Tính lời/lỗ vị thế bán put",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.3, tr. 20"
+    },
+    {
+      "question_id": "C6-040",
+      "chapter": 6,
+      "topic": "Tính tổng phí mua put phòng ngừa rủi ro",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 23"
+    },
+    {
+      "question_id": "C6-041",
+      "chapter": 6,
+      "topic": "Phòng ngừa rủi ro bằng put khi giá tăng",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 23"
+    },
+    {
+      "question_id": "C6-042",
+      "chapter": 6,
+      "topic": "Covered call bù đắp giảm giá cổ phiếu",
+      "difficulty": "application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 24"
+    },
+    {
+      "question_id": "C6-043",
+      "chapter": 6,
+      "topic": "Giới hạn bù đắp của covered call",
+      "difficulty": "application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 24"
+    },
+    {
+      "question_id": "C6-044",
+      "chapter": 6,
+      "topic": "Đầu cơ bằng mua call theo ví dụ AMP",
+      "difficulty": "application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 25"
+    },
+    {
+      "question_id": "C6-045",
+      "chapter": 6,
+      "topic": "Đầu cơ bằng mua put theo ví dụ AMP",
+      "difficulty": "application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 26"
+    },
+    {
+      "question_id": "C6-046",
+      "chapter": 6,
+      "topic": "So sánh đầu tư cổ phiếu và mua call",
+      "difficulty": "high_application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 25"
+    },
+    {
+      "question_id": "C6-047",
+      "chapter": 6,
+      "topic": "Đánh giá rủi ro đầu cơ bằng call",
+      "difficulty": "high_application",
+      "correct_answer": "C",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 25"
+    },
+    {
+      "question_id": "C6-048",
+      "chapter": 6,
+      "topic": "Tính lợi nhuận ròng chiến lược mua put",
+      "difficulty": "high_application",
+      "correct_answer": "D",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 26"
+    },
+    {
+      "question_id": "C6-049",
+      "chapter": 6,
+      "topic": "Xác định mức bảo vệ hiệu dụng bằng protective put",
+      "difficulty": "high_application",
+      "correct_answer": "A",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 23"
+    },
+    {
+      "question_id": "C6-050",
+      "chapter": 6,
+      "topic": "Đánh giá hiệu quả covered call khi giá giảm sâu",
+      "difficulty": "high_application",
+      "correct_answer": "B",
+      "source_reference": "Chuong 6-1.pdf, mục 6.4, tr. 24"
     }
   ],
   "user_attempts": [],
