@@ -46,3 +46,9 @@
 - Tạo BANG_DAP_AN_250_CAU.md để tra nhanh toàn bộ 250 đáp án.
 - Tổng tiến độ: 250/250 câu; các chương có PDF (1, 3, 4, 5, 6) đã hoàn tất; Chương 2 vẫn chờ tài liệu.
 - Bước tiếp theo: rà soát chéo toàn bộ 250 câu; khi có PDF Chương 2, xác nhận lại mục tiêu 300 hay 250 câu.
+
+
+## 2026-12-24 – Rà soát chéo ngân hàng 250 câu
+- Đọc và đối chiếu tiêu đề của 250 câu thuộc các chương 1, 3, 4, 5, 6.
+- Không phát hiện tiêu đề trùng khớp hoàn toàn; các cặp có độ tương tự cao được xem xét và giữ lại khi kiểm tra những trường hợp khác nhau (vị thế mua/bán, trạng thái giá khi đáo hạn hoặc biến đầu vào).
+- Xác minh 250 khóa đáp án, 50 câu/đáp án mỗi chương, cơ cấu độ khó 15/15/15/5 từng chương và phân bố đáp án chương 6.
