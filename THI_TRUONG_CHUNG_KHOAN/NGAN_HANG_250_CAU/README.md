@@ -33,3 +33,9 @@ Dự án xây dựng bộ câu hỏi trắc nghiệm dựa trên tài liệu mô
 
 Repository: [exist8506-bot/apk](https://github.com/exist8506-bot/apk)  
 Thư mục dự án: [THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU](https://github.com/exist8506-bot/apk/tree/main/THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU)
+
+
+## Kiểm tra chất lượng cuối
+- Đã xác minh 250 câu hỏi và 250 khóa đáp án; mỗi chương có PDF (1, 3, 4, 5, 6) có đúng 50 câu và 50 đáp án.
+- Đã rà soát cơ cấu độ khó của từng chương theo tỷ lệ 15/15/15/5.
+- Đã rà soát tiêu đề của 250 câu: không phát hiện tiêu đề trùng khớp hoàn toàn; các cặp tương tự được giữ lại khi kiểm tra những tình huống/biến đầu vào khác nhau.
