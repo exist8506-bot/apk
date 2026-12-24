@@ -25,9 +25,11 @@ Dự án xây dựng bộ câu hỏi trắc nghiệm dựa trên tài liệu mô
 - `CHUONG_3_50_CAU.md`: 50 câu Chương 3.
 - `CHUONG_4_50_CAU.md`: 50 câu Chương 4.
 - `CHUONG_5_50_CAU.md`: 50 câu Chương 5.
+- `CHUONG_6_50_CAU.md`: 50 câu Chương 6.
+- `BANG_DAP_AN_250_CAU.md`: bảng tra nhanh đáp án của 250 câu.
 
 ## Tình trạng
-**Đã hoàn thành 200/250 câu (Chương 1, 3, 4 và 5).** Chương 5 có câu hỏi tính toán về coupon, YTM, lãi tích tụ, lợi suất hiện hành, holding-period return, duration và convexity. Các quy ước kỳ trả coupon được ghi rõ trong đề bài. Chương tiếp theo sẽ được soạn sau khi người học rà soát và nhắn **TIẾP**.
+**Đã hoàn thành 250/250 câu (Chương 1, 3, 4, 5 và 6).** Chương 6 bao quát khái niệm quyền chọn, call/put, quyền chọn kiểu Mỹ/châu Âu, ITM/ATM/OTM, lời/lỗ của bốn vị thế mua/bán call/put và ứng dụng phòng ngừa rủi ro, đầu cơ, đòn bẩy, đa dạng hóa, tạo thu nhập. **Chương 2 vẫn được chừa trống** vì chưa có PDF; không có nội dung thay thế được tự suy đoán. Khi bổ sung Chương 2, sẽ xác nhận có nâng mục tiêu lên 300 câu hay điều chỉnh phạm vi 250 câu.
 
 Repository: [exist8506-bot/apk](https://github.com/exist8506-bot/apk)  
 Thư mục dự án: [THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU](https://github.com/exist8506-bot/apk/tree/main/THI_TRUONG_CHUNG_KHOAN/NGAN_HANG_250_CAU)
