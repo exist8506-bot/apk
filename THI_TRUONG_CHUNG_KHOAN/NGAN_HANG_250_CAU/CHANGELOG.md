@@ -26,3 +26,12 @@
 - Không yêu cầu công thức P/CF và P/S vì PDF chỉ liệt kê tên phương pháp; không tự suy diễn công thức tăng trưởng nhiều giai đoạn ở phần ký hiệu chưa rõ.
 - Tổng tiến độ: 150/250 câu; Chương 1, 3 và 4 hoàn tất; Chương 2 vẫn để trống.
 - Chờ người học rà soát Chương 4; chỉ chuyển sang Chương 5 khi người học nhắn **TIẾP**.
+
+## 2026-12-24 – Hoàn tất Chương 5
+- Tạo 50 câu Chương 5 trong `CHUONG_5_50_CAU.md`, bao phủ thuật ngữ, phân loại trái phiếu, sáu rủi ro, quyền chuyển đổi/call/put, quy trình định giá, giá – lợi suất, coupon bond, perpetual, zero-coupon, clean/dirty price, YTM, current yield, holding-period return, duration, modified duration và convexity.
+- Cơ cấu Chương 5: 15 nhận biết, 15 thông hiểu, 15 vận dụng, 5 vận dụng cao.
+- Phân bố đáp án Chương 5: A=13, B=13, C=12, D=12; đáp án đã ghép vào `DAP_AN.json`.
+- Kiểm tra lại phép tính giá trái phiếu coupon thường niên/bán niên, zero-coupon, accrued interest, YTM, current yield, holding-period IRR, duration, modified duration và convexity.
+- Ghi chú lỗi ngày tháng không nhất quán tại trang 25; câu hỏi chỉ sử dụng số ngày tích lũy và phép tính được nêu, không dựa vào dòng ngày tháng lỗi.
+- Tổng tiến độ: 200/250 câu; Chương 1, 3, 4 và 5 hoàn tất; Chương 2 vẫn để trống.
+- Chờ người học rà soát Chương 5; chỉ chuyển sang Chương 6 khi người học nhắn **TIẾP**.
